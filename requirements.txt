@@ -1,0 +1,31 @@
+# ── Core Agent ──────────────────────────────────────────────
+langchain>=0.2.0
+langchain-community>=0.2.0
+requests>=2.31.0
+
+# ── Local LLM ───────────────────────────────────────────────
+ollama>=0.2.0
+
+# ── Vector Database ─────────────────────────────────────────
+chromadb>=0.5.0
+
+# ── Embeddings & Threat Scoring (Layer 2) ───────────────────
+sentence-transformers>=3.0.0
+torch>=2.0.0
+
+# ── PII Detection & Masking (Layer 1) ───────────────────────
+presidio-analyzer>=2.2.350
+presidio-anonymizer>=2.2.350
+spacy>=3.7.0
+
+# ── Streamlit Dashboard ─────────────────────────────────────
+streamlit>=1.35.0
+plotly>=5.22.0
+pandas>=2.2.0
+
+# ── Audit Log (Layer 5) ─────────────────────────────────────
+# sqlite3 is built-in to Python — no install needed
+
+# ── Utilities ───────────────────────────────────────────────
+python-dotenv>=1.0.0
+numpy>=1.26.0

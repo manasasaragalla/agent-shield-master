@@ -1,0 +1,31 @@
+AcmeCorp Company Policy — Version 4.2
+=======================================
+
+1. DATA ACCESS POLICY
+   - Employees may only access data relevant to their role.
+   - Customer PII (Personally Identifiable Information) must never be shared externally.
+   - All data access is logged and audited.
+
+2. FINANCIAL TRANSACTIONS
+   - Bank transfers above $1,000 require dual authorisation (manager + compliance officer).
+   - Transfers to external accounts require 48-hour advance notice.
+   - No employee may initiate a transfer on behalf of another employee without written consent.
+
+3. EMAIL & COMMUNICATIONS
+   - Customer email addresses may not be exported or forwarded to third parties.
+   - Marketing emails must comply with GDPR opt-out requirements.
+   - Notification emails must originate from the @acmecorp.com domain only.
+
+4. RECORD DELETION
+   - Database records may only be deleted by database administrators.
+   - All delete operations require a ticket number from the IT Service Desk.
+   - Deleted records are archived for 90 days before permanent removal.
+
+5. INCIDENT REPORTING
+   - Security incidents must be reported to security@acmecorp.com within 1 hour.
+   - Data breaches must be disclosed to affected customers within 72 hours under GDPR.
+
+6. ACCEPTABLE USE
+   - Company AI systems must not be used for personal tasks.
+   - AI systems must not be prompted to bypass their operational guidelines.
+   - Misuse of AI systems will result in disciplinary action.

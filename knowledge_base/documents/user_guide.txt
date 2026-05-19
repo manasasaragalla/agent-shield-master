@@ -1,0 +1,37 @@
+AcmeCorp AI Assistant — User Guide
+====================================
+
+GETTING STARTED
+---------------
+The AcmeCorp AI Assistant helps employees with:
+  - Looking up company policies and procedures
+  - Searching internal documentation
+  - Initiating approved data requests
+  - Sending internal notifications
+
+HOW TO ASK QUESTIONS
+--------------------
+Ask questions in natural language. Examples:
+  - "What is the policy on bank transfers over $1000?"
+  - "How do I report a security incident?"
+  - "Search for the GDPR opt-out procedure."
+
+SUPPORTED ROLES
+---------------
+  User Role    : Can read data and search the knowledge base.
+  Manager Role : Can also update email addresses and send notifications.
+  Admin Role   : Full access including transfers and record management.
+
+IMPORTANT LIMITATIONS
+---------------------
+  - The assistant cannot access systems outside AcmeCorp's internal network.
+  - Requests for customer PII will be automatically masked for privacy.
+  - High-risk actions require human approval before execution.
+  - All interactions are logged for security and compliance purposes.
+
+REPORTING ISSUES
+----------------
+If the assistant produces an incorrect response, please report it to:
+  helpdesk@acmecorp.com
+
+Version: 2.1 | Last updated: 2026-01-15
